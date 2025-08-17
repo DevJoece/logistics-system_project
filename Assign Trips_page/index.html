@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assign Trips</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+    <link
+    href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css"
+    rel="stylesheet"/>
+</head>
+
+<body>
+
+    <div class="sidebar">
+        <div class="logo">
+            <img src="../Assets/logo.png" alt="logo">
+        </div>
+        <div class="nav-links">
+            <ul>
+                <li>
+                    <img src="../Assets/ic_outline-dashboard.png" alt="">
+                    <a href="">Dashboard</a>
+                </li>
+                <li>
+                    <img src="../Assets/map-icon.png" alt="">
+                    <a href="">Map View</a>
+                </li>
+                <li>
+                    <img src="../Assets/users-icon.png" alt="">
+                    <a href="">Drivers</a>
+                </li>
+                <li class="li-active">
+                    <img src="../Assets/delivery-icon.png" alt="">
+                    <a href="">Assign Trips</a>
+                </li>
+                <li>
+                    <img src="../Assets/settings-icon.png" alt="">
+                    <a href="">settings</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="header">
+            <div>
+                <h1>Assign Trips</h1>
+            </div>
+            <div class="header-right">
+                <div class="search-bar">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <input type="text">
+                </div>
+
+                <div class="notification">
+                    <i class="fa-regular fa-bell"></i>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="main-content">
+            <div class="content-left">
+                <h2 class="text">Select Driver</h2>
+                <div class="search-bar">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <input type="text" placeholder="Search driver by name, phone or ID...">
+                </div>
+                <div class="driver-cards">
+                    <div class="card_1">
+                        <div class="driver">
+                            <div class="thumbnail">
+                                <img src="../Assets/Thumbnail.png" alt="thumbnail">
+                            </div>
+                            <div class="driver-details">
+                                <h2>Sarah john</h2>
+                                <span>08112312301</span>
+                                <button class="active-btn">active</button>
+                            </div>
+                        </div>
+
+                        <div>
+                            <button class="assign-btn">Assign Trip</button>
+                        </div>
+                    </div>
+                    <div class="card_2">
+                        <div class="driver">
+                            <div class="thumbnail">
+                                <img src="../Assets/Thumbnail.png" alt="thumbnail">
+                            </div>
+                            <div class="driver-details">
+                                <h2>Obi Eze</h2>
+                                <span>08112312301</span>
+                                <button class="inactive-btn">inactive</button>
+                            </div>
+                        </div>
+
+                        <div>
+                            <button class="assign-btn inactive">Assign Trip</button>
+                        </div>
+                    </div>
+                    <div class="card_3">
+                        <div class="driver">
+                            <div class="thumbnail">
+                                <img src="../Assets/Thumbnail.png" alt="thumbnail">
+                            </div>
+                            <div class="driver-details">
+                                <h2>Femi Afolabi</h2>
+                                <span>08112312301</span>
+                                <button class="active-btn">active</button>
+                            </div>
+                        </div>
+
+                        <div>
+                            <button class="assign-btn">Assign Trip</button>
+                        </div>
+                    </div>
+                    <div class="card_4">
+                        <div class="driver">
+                            <div class="thumbnail">
+                                <img src="../Assets/Thumbnail.png" alt="thumbnail">
+                            </div>
+                            <div class="driver-details">
+                                <h2>Mike Davis</h2>
+                                <span>08112312301</span>
+                                <button class="active-btn">active</button>
+                            </div>
+                        </div>
+
+                        <div>
+                            <button class="assign-btn">Assign Trip</button>
+                        </div>
+
+                    </div>
+                    <div class="card_5">
+                        <div class="driver">
+                            <div class="thumbnail">
+                                <img src="../Assets/Thumbnail.png" alt="thumbnail">
+                            </div>
+                            <div class="driver-details">
+                                <h2>David Solomon</h2>
+                                <span>08112312301</span>
+                                <button class="active-btn">active</button>
+                            </div>
+                        </div>
+
+                        <div>
+                            <button class="assign-btn">Assign Trip</button>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+            <div class="content-right">
+                <div>
+                    <h1>Trip Assignment</h1>
+                </div>
+                <div class="sender-details">
+                    <div class="sender-details-header">
+                        <i class="ri-group-line"></i>
+                        <h2>Sender Details</h2>
+                    </div>
+                    
+                    <form class="sender-form">
+                        <div class="flex">
+                            <div>
+                                <label for="sender">Sender's Name</label>
+                                <input class="input-name"  type="text" placeholder="Enter sender's full name">
+                            </div>
+                            <div class="col">
+                                <label for="phone number">Phone Number</label>
+                                <input class="input-number"   type="tel" placeholder="Enter phone number">
+                            </div>
+                        </div>
+                        <div>
+                            <label for="address">Pick Up Address</label>
+                            <input  class="input-address"  type="text" placeholder="Enter pick up address">
+                        </div>
+                    </form>
+                </div>
+
+                <div class="receiver-details">
+                    <div class="receiver-details-header">
+                        <i class="ri-group-line"></i>
+                        <h2>Receiver Details</h2>
+                    </div>
+                    
+                    <form class="receiver-form">
+                        <div class="flex">
+                            <div>
+                                <label for="receiver">Receiver's Name</label>
+                                <input class="input-name"  type="text" placeholder="Enter receiver's full name">
+                            </div>
+                            <div>
+                                <label for="phone number">Phone Number</label>
+                                <input class="input-number"  type="tel" placeholder="Enter phone number">
+                            </div>
+                        </div>
+                        <div>
+                            <label for="address">Delivery Address</label>
+                            <input class="input-address" type="text" placeholder="Enter delivery address">
+                        </div>
+                    </form>
+                </div>
+
+                <div class="item-info">
+                    <div class="item-header">
+                        <i class="ri-group-line"></i>
+                        <h2>Item Information</h2>
+                    </div>
+                    
+                    <form class="form-item">
+                        <div>
+                            <label for="item class">Item Class</label>
+                            <select name="item-class" id="items">
+                                <option value="fragile">Fragile</option>
+                                <option value="bulky">Bulky</option>
+                                <option value="perishable">Perishable</option>
+                                <option value="high-value">High Value</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label for="note">Note to Driver</label>
+                            <textarea name="note" id="note" cols="30" rows="10"></textarea>
+                        </div>
+
+                    </form>
+                </div>
+
+                <div class="schedule">
+                    <div class="schedule-header">
+                        <i class="ri-group-line"></i>
+                        <h2>Scheduling</h2>
+                    </div>
+                    
+                    <div class="flex flex-schedule">
+                        <p class="schedule-paragraph">Now</p>
+                        <span class="schedule-text">Schedule for later</span>
+                    </div>
+                </div>
+
+                <div class="footer">
+                    <div class="footer-btn">
+                        <button class="cancel-btn">
+                            Cancel
+                        </button>
+                        <button class="assign-btn">Assign Trip</button>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>

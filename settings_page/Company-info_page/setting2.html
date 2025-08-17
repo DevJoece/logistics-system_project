@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Swift Drop</title>
+    <link rel="stylesheet" href="../Profile-setting_page/settings.css">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+</head>
+<body>
+    <aside class="aside">
+        <img src="../../Images/37b480e56722546ec7d05eec434fae6bfae829df.png" alt="Swift Drop Logo">
+        <hr>
+        <div class="aside-nav">
+            <ul>
+                <li><a href="/dashboard/dashboard.html"><i class="ri-dashboard-line"></i>Dashboard</a></li>
+                <li><a href="#"><i class="ri-map-pin-line"></i>Map View</a></li>
+                <li><a href="/driver/driver.html"><i class="ri-group-line"></i>Drivers</a></li>
+                <li><a href="#"><i class="ri-truck-line"></i>Assign Trips</a></li>
+                <li class="active"><a href="/setting Page/settings.html"><i class="ri-settings-3-line"></i>Settings</a></li>
+            </ul>
+        </div>
+    </aside>
+    <main class="main">
+        <nav class="navbar">
+            <h1>Settings</h1>
+            <div class="navright">
+                <span class="search">
+                    <i class="ri-search-line"></i>
+                    <input type="search">
+                </span>
+                <i class="ri-notification-4-line"></i>
+            </div>
+        </nav>
+
+        <section>
+            <div class="setting-menu">
+                <ul>
+                    <li><a href="/setting Page/settings.html"><i class="ri-dashboard-line"></i>Profile Setting</a></li>
+                    <li class="active"><a href="/setting Page/setting2.html"><i class="ri-map-pin-line"></i>Company Info</a></li>
+                    <li><a href="#"><i class="ri-group-line"></i>Notification</a></li>
+                    <li><a href="#"><i class="ri-truck-line"></i>Delivery Preferences</a></li>
+                    <li><a href="#"><i class="ri-settings-3-line"></i>Danger Zone</a></li>
+                </ul>
+            </div>
+
+            <div class="setting-details">
+                <div class="setting-details1">
+                    <div class="details-header">
+                        <h4>Company Details</h4>
+                        <p>Manage your company information and details</p>
+                    </div>
+
+                    <form class="setting-details-form">
+                        <div class="upper-details">
+                            <label>
+                                Company Name <br>
+                                <input placeholder="John Doe">
+                            </label>
+                            <label>
+                                Comapany Email Address <br>
+                                <input placeholder="08081082987">
+                            </label>
+                        </div>
+                        <label class=" upper-details-email">
+                            Business Address
+                            <input placeholder="adamsadebiyi0@gmail.com" type="text">
+                        </label>
+                    </form>
+                </div>
+
+                <div class="setting-details2">
+                    <div class="details-header">
+                        <h4>Branding</h4>
+                        <p>Customize your company’s visual identity</p>
+                    </div>
+
+                    <div class="brand-color">
+                        <h5>Brand Colour</h5>
+                        <span>
+                            <div class="color-picker" id="colorPicker">
+                              <div class="color-box" id="colorBox"></div>
+                                <span id="colorCode">#3498db</span>
+                              <input type="color" id="hiddenColorInput" class="hidden-color-input" value="#3498db">
+                            </div>
+                        </span>
+                    </div>
+
+                    <div>
+                        <h5>Company Logo</h5>
+                    </div>
+
+                    <div>
+                        <i></i>
+                        <p>Drag your logo here, or click to browse</p>
+                        <button>Choose File</button>
+                    </div>
+
+                </div>
+
+                <button>Save Changes</button>
+            </div>
+
+
+        </section>
+
+
+
+    </main>
+
+<script src="../Profile-setting_page/settings.js"></script>
+</body>
+</html>

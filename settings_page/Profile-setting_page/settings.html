@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Swift Drop</title>
+    <link rel="stylesheet" href="/setting Page/settings.css">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+</head>
+<body>
+    <aside class="aside">
+        <img src="../../Images/37b480e56722546ec7d05eec434fae6bfae829df.png" alt="Swift Drop Logo">
+        <hr>
+        <div class="aside-nav">
+            <ul>
+                <li><a href="/dashboard/dashboard.html"><i class="ri-dashboard-line"></i>Dashboard</a></li>
+                <li><a href="#"><i class="ri-map-pin-line"></i>Map View</a></li>
+                <li><a href="/driver/driver.html"><i class="ri-group-line"></i>Drivers</a></li>
+                <li><a href="#"><i class="ri-truck-line"></i>Assign Trips</a></li>
+                <li class="active"><a href="/setting Page/settings.html"><i class="ri-settings-3-line"></i>Settings</a></li>
+            </ul>
+        </div>
+    </aside>
+    <main class="main">
+        <nav class="navbar">
+            <h1>Settings</h1>
+            <div class="navright">
+                <span class="search">
+                    <i class="ri-search-line"></i>
+                    <input type="search">
+                </span>
+                <i class="ri-notification-4-line"></i>
+            </div>
+        </nav>
+
+        <section>
+            <div class="setting-menu">
+                <ul>
+                    <li class="active"><a href="#"><i class="ri-dashboard-line"></i>Profile Setting</a></li>
+                    <li><a href="/setting Page/setting2.html"><i class="ri-map-pin-line"></i>Company Info</a></li>
+                    <li><a href="#"><i class="ri-group-line"></i>Notification</a></li>
+                    <li><a href="#"><i class="ri-truck-line"></i>Delivery Preferences</a></li>
+                    <li><a href="#"><i class="ri-settings-3-line"></i>Danger Zone</a></li>
+                </ul>
+            </div>
+
+            <div class="setting-details">
+                <div class="setting-details1">
+                    <div class="details-header">
+                        <h4>Profile Information</h4>
+                        <p>Update your personal information and profile photo</p>
+                    </div>
+                    <div class="modal-upload">
+                        <div class="image-uploader">
+                             <label for="fileUpload">
+                               <div class="upload-circle">
+                                <i class="ri-upload-line upload-icon"></i>
+                               </div>
+                             </label>
+                             <input type="file" id="fileUpload" accept="image/*" hidden>
+                        </div>
+                        <button>Upload Photo</button>
+                    </div>
+                    <form class="setting-details-form">
+                        <div class="upper-details">
+                            <label>
+                                Full Name <br>
+                                <input placeholder="John Doe">
+                            </label>
+                            <label>
+                                Phone Number <br>
+                                <input placeholder="08081082987">
+                            </label>
+                        </div>
+                        <label class=" upper-details-email">
+                            Email Address
+                            <input placeholder="adamsadebiyi0@gmail.com" type="email">
+                        </label>
+                    </form>
+                </div>
+
+                <div class="setting-details2">
+                    <div class="details-header">
+                        <h4>Change Password</h4>
+                        <p>Update your password to keep your account secure</p>
+                    </div>
+
+                    <form class="setting-details-form">
+                        <label> <br>
+                                Current Password
+                                <input type="password">
+                        </label>
+                        <div class="upper-details">
+                            <label>
+                                New Password <br>
+                                <input type="password">
+                            </label>
+                            <label>
+                                Confirm password <br>
+                                <input type="password">
+                            </label>
+                        </div>
+
+                    </form>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+<script src="/dashboard/dashboard.js"></script>
+</body>
+</html>

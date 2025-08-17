@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Settings</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet" />
+</head>
+
+<body>
+
+    <div class="sidebar">
+        <div class="logo">
+            <img src="../../Assets/logo.png" alt="logo">
+        </div>
+        <div class="nav-links">
+            <ul>
+                <li>
+                    <img src="../../Assets/ic_outline-dashboard.png" alt="">
+                    <a href="">Dashboard</a>
+                </li>
+                <li>
+                    <img src="../../Assets/map-icon.png" alt="">
+                    <a href="">Map View</a>
+                </li>
+                <li>        
+                    <img src="../../Assets/users-icon.png" alt="">
+                    <a href="">Drivers</a>
+                </li>
+                <li>
+                    <img src="../../Assets/delivery-icon.png" alt="">
+                    <a href="">Assign Trips</a>
+                </li>
+                <li class="li-active">
+                    <img src="../../Assets/settings-icon.png" alt="">
+                    <a href="">settings</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="header">
+            <div>
+                <h1>Settings</h1>
+            </div>
+            <div class="header-right">
+                <div class="search-bar">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <input type="text">
+                </div>
+
+                <div class="notification">
+                    <i class="fa-regular fa-bell"></i>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="main-content">
+            <div class="main-sidebar">
+                <div class="nav-links black">
+                    <ul>
+                        <li>
+                            <img src="../../Assets/user_icon.png" alt="">
+                            <a href="">Profile Setting</a>
+                        </li>
+                        <li>
+                            <img src="../../Assets/company-icon.png" alt="">
+                            <a href="">Company Info</a>
+                        </li>
+                        <li>
+                            <img src="../../Assets/notification-icon.png" alt="">
+                            <a href="">Notifications</a>
+                        </li>
+                        <li>
+                            <img src="../../Assets/carbon_delivery.png" alt="">
+                            <a href="">Delivery <br> Preferences</a>
+                        </li>
+                        <li class="li-active">
+                            <img src="../../Assets/danger-triangle-outline (1).png" alt="">
+                            <a href="" class="active">Danger Zone</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="log-out">
+                    <a href="#">
+                        <img src="../../Assets/logout-icon.png" alt="">
+                        Log Out
+                    </a>
+                </div>
+            </div>
+
+            <div class="content">
+                <div class="wrapper">
+                    <div class="content-header">
+                        <div class="text">
+                            <img src="../../Assets/solar_danger-triangle-outline.png" alt="">
+                            <h2>Danger Zone</h2>
+                        </div>
+                        <p>These actions cannot be undone. Please proceed with caution.</p>
+                    </div>
+
+                    <div class="flex">
+                        <div>
+                            <h3>Export Data</h3>
+                            <p>Download all your data in CSV or PDF format</p>
+                        </div>
+                        <div class="btn">
+                            <button>
+                                <img src="../../Assets/download-icon.png" alt="">
+                                CSV
+                            </button>
+                            <button>
+                                <img src="../../Assets/download-icon.png" alt="">
+                                PDF
+                            </button>
+                        </div>
+                    </div>
+                    <div class="flex">
+                        <div>
+                            <h3>Reset All Settings</h3>
+                            <p>Reset all settings to their default values</p>
+                        </div>
+                        <div>
+                            <button class="btn-reset" id="reset-btn">
+                                <img src="../../Assets/reset-icon.png" alt="">
+                                Reset
+                            </button>
+                        </div>
+                    </div>
+                    <div class="flex">
+                        <div>
+                            <h3>Delete Workspace</h3>
+                            <p>Permanently delete this work space and all associated data</p>
+                        </div>
+                        <div>
+                            <button class="delete-btn" id="delete-btn">
+                                <img src="../../Assets/delete-icon.png" alt="">
+                                Delete Workspace
+                            </button>
+                        </div>
+                    </div>
+
+
+                </div>
+                <div class="modal modal-reset" id="reset-modal">
+                    <h3>Are you sure?</h3>
+                    <p>This will reset all your settings to their default values. This action cannot be undone.</p>
+                    <div class="modal-btn">
+                        <button class="btn-cancel" id="cancel-reset" >Cancel</button>
+                        <button class="reset-btn">Reset Settings</button>
+                    </div>
+                </div>
+                <div class="modal modal-delete" id="delete-modal">
+                    <h3>Delete Workspace</h3>
+                    <p>This action cannot be undone. This will permanently delete your workspace and all associated data
+                        including trips, drivers, and settings.</p>
+                    <div class="modal-btn">
+                        <button class="btn-cancel" id="cancel-btn">Cancel</button>
+                        <button class="btn-delete">Delete Workspace</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+
+    <script src="script.js"></script>
+</body>
+
+</html>

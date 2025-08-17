@@ -1,0 +1,506 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --color1: #333333;
+    --color2: #F5F5F5;
+    --color3: #EB5E28;
+    --color4: #CDD0D5;
+    --color5: #040404;
+    --color6: #E0E0E0;
+    --color7: #F7F7F7;
+    --color8: #00E676;
+    --color9: #BDBDBD;
+    --color10: #E53935;
+}
+
+body {
+    display: flex;
+    background-color: var(--color7);
+    font-family: "Inter", sans-serif;
+    position: relative;
+}
+
+.aside {
+    background-color: var(--color5);
+    height: 100vh;
+    width: 15rem;
+    position: fixed;
+}
+
+.aside img {
+    height: 150px;
+    width: 162px;
+    margin-bottom: -2rem;
+    display: flex;
+    margin-left: 1.5rem;
+}
+
+hr {
+    border: 0;
+    border-top: 1px solid #FFFFFF80;
+}
+
+.aside-nav {
+    display: flex;
+    flex-direction: column;
+    margin-top: 2.5rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.aside-nav ul {
+    display: flex;
+    gap: 1rem;
+    flex-direction: column;
+}
+
+.aside-nav ul li a {
+    color: white;
+    text-decoration: none;
+    text-align: left;
+}
+
+.aside-nav ul li a i {
+    margin-right: 0.6rem;
+}
+
+.aside-nav ul li {
+    list-style: none;
+    padding: 0.7rem 1.5rem;
+    font-size: 1.2rem;
+}
+
+.aside-nav ul li.active, .aside-nav ul li:hover  {
+    background-color: var(--color3);
+    border-radius: 16px;
+    border: none;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+main {
+    margin-left: 15rem;
+    width: 100%;
+    position: relative;
+}
+
+.navbar {
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 5%);
+    background-color: white;
+}
+
+.nav1 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid #ddd;
+}
+
+.nav2 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1rem;
+}
+
+.nav2 label {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.nav2-button {
+    display: flex;
+    gap: 1rem;
+}
+
+.nav2-button button {
+    background: none;
+    padding: 0.5rem 1rem;
+    border: 1px solid #E0E0E0;
+    border-radius: 8px;
+}
+
+.navbar h1 {
+    font-size: 1.6rem;
+    font-weight: 700;
+    padding: 1rem;
+}
+
+.navright {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+}
+
+.navright span button {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.55rem;
+    background: #E8E8E8;
+    border: none;
+    border-radius: 8px;
+    width: 7rem;
+    font-size: 0.7rem;
+    padding-left: 1rem;
+}
+
+.navright span button i {
+    font-size: 1rem;
+}
+
+.navright i {
+    color: var(--color1);
+    padding-right: 0.5rem;
+}
+
+.search {
+    position: relative;
+}
+
+.search i {
+    position: absolute;
+    left: 0.7rem;
+    top: 0.5rem;
+}
+
+.navright input {
+    padding: 0.55rem 0.55rem 0.55rem 2rem;
+    width: 15rem;
+    border: 1px solid #E0E0E0;
+    background-color: none;
+    border-radius: 8px;
+}
+
+.navright input::placeholder {
+    font-size: 0.7rem;
+    color: #BDBDBD;
+}
+
+
+
+.driver-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid #ddd;
+}
+
+.driver-heading button {
+    background-color: var(--color3);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    padding: 0.8rem;
+    width: 10rem;
+}
+
+.driver-heading a {
+    width: 10rem;
+    margin-right: 2rem;
+}
+
+.top-drivers-section {
+    margin: 2rem 1rem 2rem 1rem;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 5%);
+}
+
+.top-drivers-section h3 {
+    padding: 1.2rem 3rem;
+}
+
+.top-drivers-section table {
+    border-collapse: collapse;
+    width: 100%;
+    border-radius: 0, 0, 8, 8;
+
+}
+
+.top-drivers-info th {
+    text-align: center;
+    padding: 1rem;
+    font-weight: 400;
+}
+
+.top-drivers-info tr  {
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+}
+
+.top-drivers-info td {
+    padding: 0.5rem;
+}
+
+.top-drivers-info td img, .modal-upload img {
+    border-radius: 50%;
+}
+
+.view button {
+    background: none;
+    border: 1px solid var(--color10);
+    color: var(--color10);
+    border-radius: 8px;
+    padding: 0.4rem 1rem;
+}
+
+.status button {
+    background-color: #00E676;
+    border: none;
+    border-radius: 20px;
+    padding: 0.4rem 0.8rem;
+    font-size: 0.7rem;
+}
+
+.top-drivers-info tr:last-child {
+    border-bottom: none;
+}
+
+
+
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  display: none; /* Hidden initially */
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.modal-box {
+    background-color: white;
+    z-index: 10000;
+    position: fixed;
+    left: 40%;
+    top: 4%;
+    display: none;
+    flex-direction: column;
+    border-radius: 10px;
+    animation: fadeInUp 0.3s ease;
+
+    max-height: 90vh;     /* Limit height to 80% of viewport */
+    overflow-y: auto;     /* Enable vertical scroll if needed */
+}
+
+@keyframes fadeInUp {
+  from {
+    transform: translateY(20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* Wrapper */
+.image-uploader {
+  display: flex;
+}
+
+/* Circle */
+.upload-circle {
+  width: 100px;
+  height: 100px;
+  background-color: #f2f2f2;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+/* Hover effect */
+.upload-circle:hover {
+  background-color: #e6e6e6;
+  border-color: #333;
+}
+
+/* Icon inside */
+.upload-icon {
+  font-size: 2rem;
+  color: #33333382;
+}
+
+.modal-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid #ddd;
+    padding: 1rem;
+
+    flex-shrink: 0; /* Prevent from shrinking */
+    position: sticky;
+    top: 0; /* Header sticks to top */
+    z-index: 1;
+}
+
+.modal-body {
+    overflow-y: auto;
+    flex-grow: 1; /* Fill remaining space */
+}
+
+/* WebKit browsers (Chrome, Safari, Edge, Opera) */
+.modal-body::-webkit-scrollbar {
+  width: 5px; /* Thin scrollbar */
+}
+
+.modal-body::-webkit-scrollbar-track {
+  background: transparent; /* No visible track */
+}
+
+.modal-body::-webkit-scrollbar-thumb {
+  background: rgba(0, 0, 0, 0.3); /* Subtle dark thumb */
+  border-radius: 10px;
+}
+
+.modal-body::-webkit-scrollbar-thumb:hover {
+  background: rgba(0, 0, 0, 0.5); /* Slightly darker on hover */
+}
+
+/* Firefox */
+.modal-body {
+  scrollbar-width: thin;                /* Makes it thinner */
+  scrollbar-color: rgba(0, 0, 0, 0.3) transparent; /* thumb | track */
+}
+
+
+.modal-upload {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    margin: 1rem 1rem 0 1rem;
+}
+
+.modal-upload2 {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    margin: 1rem 1rem 0 1rem;
+}
+
+.modal-upload2 img {
+    border-radius: 50%;
+}
+
+.modal-upload button {
+    background: none;
+    border: 1px solid #333333;
+    border-radius: 8px;
+    padding: 0.5rem 1rem;
+}
+
+.modal-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin: 1rem;
+    width: 20rem;
+}
+
+.active-status {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+/* Wrapper */
+.switch {
+  display: inline-block;
+  width: 40px;
+  height: 20px;
+  position: relative;
+  vertical-align: middle;
+}
+
+/* Hide native checkbox but keep it accessible */
+.switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+  position: absolute;
+  left: -9999px;
+}
+
+/* The slider track */
+.slider {
+  position: absolute;
+  cursor: pointer;
+  inset: 0;                 /* top:0; right:0; bottom:0; left:0; */
+  background-color: #d1d1d1;/* off (gray) */
+  border-radius: 999px;
+  transition: background-color 200ms ease;
+  box-shadow: inset 0 0 0 1px rgba(0,0,0,0.03);
+}
+
+/* The round knob */
+.slider::before {
+  content: "";
+  position: absolute;
+  height: 14px;
+  width: 14px;
+  left: 3px;
+  top: 3px;
+  background: #fff;
+  border-radius: 50%;
+  transition: transform 200ms ease;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.12);
+}
+
+/* When checked: move knob and change track color */
+.switch input:checked + .slider {
+  background-color: #2ecc71; /* green when ON */
+}
+
+.switch input:checked + .slider::before {
+  transform: translateX(20px);
+}
+
+/* Focus styles for keyboard accessibility */
+.switch input:focus + .slider {
+  box-shadow: 0 0 0 4px rgba(46,204,113,0.15); /* subtle green glow */
+}
+
+
+.modal-inner {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+}
+
+.modal-form input {
+    width: 100%;
+    border-radius: 8px;
+    padding: 0.5rem;
+    border: 1px solid #AAAAAACC;
+}
+
+.modal-form button {
+    border: none;
+    background-color: var(--color3);
+    color: white;
+    border-radius: 8px;
+    padding: 0.65rem;
+}
+
+.modal-form label {
+    font-size: 0.8rem;
+}

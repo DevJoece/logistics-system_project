@@ -1,0 +1,231 @@
+@import url('https://fonts.googleapis.com/css2?family=Geist:wght@100..900&display=swap');
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+body{
+    display: flex;
+    height: 100vh; 
+    font-size: 1rem;
+    font-family: 'Geist', sans-serif;
+}
+.sidebar{
+    background-color:#040404 ;
+    width:18%; 
+    height: 100vh;
+    position: fixed;
+    display: flex; 
+    flex-direction: column;
+    align-items: center;
+    gap: .4em;
+    padding: .1em;
+    font-size: 1.125rem;
+    font-weight: 600;
+    line-height: 28.000000000000004%;
+
+
+}
+.logo img{
+    width: 230px;
+    height: 230px;
+    margin-top: -50px;
+    margin-left: -35px;
+}
+.nav-links ul{
+    display: flex;
+    flex-direction: column;
+    gap: .8em;
+}
+.nav-links li{
+    font-size: .8rem;
+    font-weight: 600;
+    /* line-height: 28.000000000000004%; */
+    letter-spacing: 0%;
+    list-style: none;
+    margin-bottom: 1.1em;
+    display: flex;
+    align-items: center;
+    border-radius: 1rem;
+    padding: 0 1.5em;
+    transition: background 0.3s ease-in-out;
+    gap: .3em;
+}
+.nav-links li img,
+.log-out img{
+    width: 20px;
+    height: 20px;
+}
+.nav-links .li-active,
+.nav-links li:hover{
+    background:#EB5E28;
+    width: 198px;
+    padding: 1em;
+    cursor: pointer;
+   
+}
+
+.nav-links li a{
+    text-decoration: none;
+    color:#FFFFFF;
+}
+.container{
+    width: 82%;
+    z-index: 100;
+    margin-left: 18%;
+}
+
+.header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 47px;
+    padding:0.6875em 1.1875em;
+    box-shadow: 0 10px 4px 0 rgba(0, 0, 0, 0.05);
+
+}
+.header h1{
+    font-weight: 700;
+    font-size: 2rem;
+    line-height: 40%;
+    letter-spacing: 0%;
+    color:#333333;
+}
+.header-right{
+    display: flex;
+    align-items: center;
+    gap:.6em;
+}
+.search-bar{
+     width: 255px;
+     height: 47px;
+     border-radius: 8px;
+     padding:0.6875em 1.1875em;
+     border: 1px solid #E0E0E0;
+     display: flex;
+     align-items: center;
+     gap: .2em;
+     background-color: #E0E0E0;
+
+}
+.search-bar i{
+    color: #333333;
+    width: 18px;
+    height: 18px;
+    display: block;
+}
+.search-bar input{
+    border: none;
+    outline: none;
+    font-weight: 400;
+    font-size: 0.875rem;
+    line-height: 20%;
+    letter-spacing: 0%;
+    background-color: #E0E0E0;
+}
+.notification  i{
+    width: 22px;
+    height: 22px;
+}
+.main-content{
+    display: flex;
+    gap: 2em;
+}
+.main-sidebar{
+    width: 250px;
+    height: 600px;
+    background-color:#FFFFFF ;
+    box-shadow: 0 10px 4px 11px rgba(0, 0, 0, 0.05);
+    padding: 2em;
+    display: flex;
+    flex-direction: column;
+}
+.black li a{
+    color: #333333;
+}
+.li-active .active{
+    color:#FFFFFF;
+}
+.log-out{
+    margin-top: 10em;
+}
+.log-out a{
+    display: flex;
+    align-items: center;
+    gap: .3em;
+    text-decoration: none;
+    color: #EB5E28;
+    font-weight: 600;
+    font-size: 1rem;
+    margin-left: .8em;
+}
+.wrapper{
+    width: 700px;
+    height: 289px;
+    color: #FFFFFF;
+    margin: 1em auto 0 auto;
+    color: #333333;
+    box-shadow: 0 10px 4px 11px rgba(0, 0, 0, 0.03);
+    padding: 2em;
+}
+.content-header h2{
+    font-weight: 500;
+    font-size: 1.5rem;
+}
+.content-header p{
+    font-weight: 400;
+     margin-bottom: 1em;
+}
+.form{
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+}
+.form p{
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: #333333;
+    margin-bottom: .3em;
+   
+}
+.flex{
+    display: flex;
+    gap: 1em;
+}
+.flex input{
+    width: 300px;
+    height: 45px;
+    border-radius: 8px;
+    border: 1px solid #AAAAAACC;
+    padding: 0 1rem;
+}
+.row input{
+    width: 600px;
+    height: 45px;
+    border-radius: 8px;
+    border: 1px solid #AAAAAACC;
+    padding: 0 1rem;
+}
+.btn{
+    display: flex;
+    margin-left: 36em;
+}
+.btn button{
+    background:#EB5E28;
+    border-radius:8px;
+    padding: 0.6785em 1.5em;
+    font-weight: 400;
+    font-size: 0.875rem;
+    color: #FFFFFF;
+    border: none;
+    cursor: pointer;
+    margin-top: 2em;
+}
+.btn button:hover{
+    opacity: .7;
+}

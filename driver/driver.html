@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Swift Drop</title>
+    <link rel="stylesheet" href="driver.css">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+</head>
+<body>
+    <aside class="aside">
+        <img src="../Images/37b480e56722546ec7d05eec434fae6bfae829df.png" alt="Swift Drop Logo">
+        <hr>
+        <div class="aside-nav">
+            <ul>
+                <li><a href="/dashboard/dashboard.html"><i class="ri-dashboard-line"></i>Dashboard</a></li>
+                <li><a href="#"><i class="ri-map-pin-line"></i>Map View</a></li>
+                <li class="active"><a href="/driver/driver.html"><i class="ri-group-line"></i>Drivers</a></li>
+                <li><a href="#"><i class="ri-truck-line"></i>Assign Trips</a></li>
+                <li><a href="/setting Page/settings.html"><i class="ri-settings-3-line"></i>Settings</a></li>
+            </ul>
+        </div>
+    </aside>
+    <main class="main">
+        <nav class="navbar">
+            <div class="nav1">
+                <h1>Drivers</h1>
+                <div class="navright">
+                    <span class="search">
+                        <i class="ri-search-line"></i>
+                        <input type="search" placeholder="Search driver by name, phone or ID...">
+                    </span>
+                    <span>
+                        <button>All <i class="ri-arrow-drop-down-line"></i></button>
+                    </span>
+                    <span>
+                        <button>Name <i class="ri-arrow-drop-down-line"></i></button>
+                    </span>
+                    <i class="ri-notification-4-line"></i>
+                </div>
+            </div>
+
+            <div class="nav2">
+                <label>
+                    <input type="checkbox">
+                    <p>Select all</p>
+                </label>
+
+                <div class="nav2-button">
+                    <button>Set Active</button>
+                    <button>Set Inactive</button>
+                    <button>Remove</button>
+                </div>
+            </div>
+
+        </nav>
+
+
+
+
+
+        <section class="top-drivers-section">
+            <div class="driver-heading">
+                <h3>All Drivers</h3>
+                <a><button id="openModalBtn">Add New Driver</button></a>
+            </div>
+
+                <table class="top-drivers-info">
+                    <thead>
+                       <tr>
+                        <th>Photo</th>
+                        <th>Name</th>
+                        <th>Status</th>
+                        <th>Phone</th>
+                        <th>Total Trips</th>
+                       </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>
+                                <img src="../Images/bdced97d471cb77b63f29f70d262982bdbe829ed.png" alt="Driver thumbmail" height="49px" width="49px">
+                            </td>
+                            <td>Chinedu Eze</td>
+                            <td class="status"><button>active</button></td>
+                            <td>08112312301</td>
+                            <td>156</td>
+                            <td class="view"><button id="openModalBtn2">View</button></td>
+                        </tr>
+
+                        <tr>
+                            <td>
+                                <img src="../Images/bdced97d471cb77b63f29f70d262982bdbe829ed.png" alt="Driver thumbmail" height="49px" width="49px">
+                            </td>
+                            <td>Chinedu Eze</td>
+                            <td class="status"><button>active</button></td>
+                            <td>08112312301</td>
+                            <td>156</td>
+                            <td class="view"><button>View</button></td>
+                        </tr>
+
+                        <tr>
+                            <td>
+                                <img src="../Images/bdced97d471cb77b63f29f70d262982bdbe829ed.png" alt="Driver thumbmail" height="49px" width="49px">
+                            </td>
+                            <td>Chinedu Eze</td>
+                            <td class="status"><button>active</button></td>
+                            <td>08112312301</td>
+                            <td>156</td>
+                            <td class="view"><button>View</button></td>
+                        </tr>
+
+                        <tr>
+                            <td>
+                                <img src="../Images/bdced97d471cb77b63f29f70d262982bdbe829ed.png" alt="Driver thumbmail" height="49px" width="49px">
+                            </td>
+                            <td>Chinedu Eze</td>
+                            <td class="status"><button>active</button></td>
+                            <td>08112312301</td>
+                            <td>156</td>
+                            <td class="view"><button>View</button></td>
+                        </tr>
+
+                        <tr>
+                            <td>
+                                <img src="../Images/bdced97d471cb77b63f29f70d262982bdbe829ed.png" alt="Driver thumbmail" height="49px" width="49px">
+                            </td>
+                            <td>Chinedu Eze</td>
+                            <td class="status"><button>active</button></td>
+                            <td>08112312301</td>
+                            <td>156</td>
+                            <td class="view"><button>View</button></td>
+                        </tr>
+
+                         <tr>
+                            <td>
+                                <img src="../Images/bdced97d471cb77b63f29f70d262982bdbe829ed.png" alt="Driver thumbmail" height="49px" width="49px">
+                            </td>
+                            <td>Chinedu Eze</td>
+                            <td class="status"><button>active</button></td>
+                            <td>08112312301</td>
+                            <td>156</td>
+                            <td class="view"><button>View</button></td>
+                        </tr>
+
+                         <tr>
+                            <td>
+                                <img src="../Images/bdced97d471cb77b63f29f70d262982bdbe829ed.png" alt="Driver thumbmail" height="49px" width="49px">
+                            </td>
+                            <td>Chinedu Eze</td>
+                            <td class="status"><button>active</button></td>
+                            <td>08112312301</td>
+                            <td>156</td>
+                            <td class="view"><button>View</button></td>
+                        </tr>
+
+                         <tr>
+                            <td>
+                                <img src="../Images/bdced97d471cb77b63f29f70d262982bdbe829ed.png" alt="Driver thumbmail" height="49px" width="49px">
+                            </td>
+                            <td>Chinedu Eze</td>
+                            <td class="status"><button>active</button></td>
+                            <td>08112312301</td>
+                            <td>156</td>
+                            <td class="view"><button>View</button></td>
+                        </tr>
+
+                         <tr>
+                            <td>
+                                <img src="../Images/bdced97d471cb77b63f29f70d262982bdbe829ed.png" alt="Driver thumbmail" height="49px" width="49px">
+                            </td>
+                            <td>Chinedu Eze</td>
+                            <td class="status"><button>active</button></td>
+                            <td>08112312301</td>
+                            <td>156</td>
+                            <td class="view"><button>View</button></td>
+                        </tr>
+
+                         <tr>
+                            <td>
+                                <img src="../Images/bdced97d471cb77b63f29f70d262982bdbe829ed.png" alt="Driver thumbmail" height="49px" width="49px">
+                            </td>
+                            <td>Chinedu Eze</td>
+                            <td class="status"><button>active</button></td>
+                            <td>08112312301</td>
+                            <td>156</td>
+                            <td class="view"><button>View</button></td>
+                        </tr>
+
+                         <tr>
+                            <td>
+                                <img src="../Images/bdced97d471cb77b63f29f70d262982bdbe829ed.png" alt="Driver thumbmail" height="49px" width="49px">
+                            </td>
+                            <td>Chinedu Eze</td>
+                            <td class="status"><button>active</button></td>
+                            <td>08112312301</td>
+                            <td>156</td>
+                            <td class="view"><button>View</button></td>
+                        </tr>
+
+                         <tr>
+                            <td>
+                                <img src="../Images/bdced97d471cb77b63f29f70d262982bdbe829ed.png" alt="Driver thumbmail" height="49px" width="49px">
+                            </td>
+                            <td>Chinedu Eze</td>
+                            <td class="status"><button>active</button></td>
+                            <td>08112312301</td>
+                            <td>156</td>
+                            <td class="view"><button>View</button></td>
+                        </tr>
+                    </tbody>
+                </table>
+        </section>
+
+        <div id="modalOverlay" class="modal-overlay"></div>
+        <section class="modal-box" id="modalBox">
+            <div class="modal-heading">
+                <h4>Add New Driver</h4>
+                <i class="ri-close-fill close-btn2"></i>
+            </div>
+
+            <div class="modal-body">
+                <div class="modal-upload">
+                    <div class="image-uploader">
+                         <label for="fileUpload">
+                           <div class="upload-circle">
+                            <i class="ri-upload-line upload-icon"></i>
+                           </div>
+                         </label>
+                         <input type="file" id="fileUpload" accept="image/*" hidden>
+                    </div>
+                    <button>Upload Photo</button>
+                </div>
+
+                <div>
+                    <form class="modal-form">
+                        <label>
+                            Full Name <br>
+                            <input placeholder="Enter driver full name">
+                        </label>
+                        <label>
+                            Enter Email address <br>
+                            <input placeholder="Enter email address">
+                        </label>
+                        <div class="modal-inner">
+                            <label>
+                                Phone Number <br>
+                                <input placeholder="Enter phone number">
+                            </label>
+                            <label>
+                                Date of birth <br>
+                                <input>
+                            </label>
+                        </div>
+                            <label>
+                                Number plate <br>
+                                <input placeholder="Add Plate Number">
+                            </label>
+                            <label>
+                                Guarantor's Name <br>
+                                <input>
+                            </label>
+                            <label>
+                                Guarantor's Phone Number <br>
+                                <input>
+                            </label>
+                            <label>
+                                Guarantor's Address <br>
+                                <input>
+                            </label>
+                            <button>Add Driver</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <section class="modal-box" id="modalBox2">
+            <div class="modal-heading">
+                <h4>Driver's details</h4>
+                <i class="ri-close-fill close-btn"></i>
+            </div>
+
+            <div class="modal-body">
+                <div class="modal-upload2">
+                    <img src="../Images/bdced97d471cb77b63f29f70d262982bdbe829ed.png" alt="driver's image" height="100px" width="100px">
+                </div>
+
+                <div>
+                    <form class="modal-form">
+                        <label>
+                            Full Name <br>
+                            <input placeholder="Adams Adebiyi">
+                        </label>
+                        <label>
+                            Email <br>
+                            <input placeholder="adamsadebiyi@gmail.com">
+                        </label>
+                        <label>
+                            Phone Number <br>
+                            <input placeholder="08081082987">
+                        </label>
+                        <label>
+                            Date of birth <br>
+                            <input placeholder="10-6-2025">
+                        </label>
+                        <label>
+                            Number plate <br>
+                            <input placeholder="AXY-234-NGN">
+                        </label>
+                        <label>
+                            Guarantor's Name <br>
+                            <input placeholder="Mr Oluwafemi">
+                        </label>
+                        <label>
+                            Guarantor's Phone Number <br>
+                            <input placeholder="08075456732">
+                        </label>
+                        <label>
+                            Guarantor's Address <br>
+                            <input placeholder="5, Zion Street, Lagos">
+                        </label>
+
+                        <div class="active-status">
+                            <span id="statusText">Active status</span>
+                            <label class="switch">
+                                <input type="checkbox" id="statusToggle" aria-label="Status toggle">
+                                <span class="slider"></span>
+                            </label>
+
+                        </div>
+                        <button>Save Changes</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+<script src="/driver/driver.js"></script>
+</body>
+</html>

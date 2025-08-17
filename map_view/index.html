@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Map View</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+</head>
+
+<body>
+    <div class="sidebar">
+        <div class="logo">
+            <img src="../Assets/logo.png" alt="logo">
+        </div>
+        <div class="nav-links">
+            <ul>
+                <li>
+                    <img src="../Assets/ic_outline-dashboard.png" alt="">
+                    <a href="">Dashboard</a>
+                </li>
+                <li class="li-active">
+                    <img src="../Assets/map-icon.png" alt="">
+                    <a href="">Map View</a>
+                </li>
+                <li>
+                    <img src="../Assets/users-icon.png" alt="">
+                    <a href="">Drivers</a>
+                </li>
+                <li>
+                    <img src="../Assets/delivery-icon.png" alt="">
+                    <a href="">Assign Trips</a>
+                </li>
+                <li>
+                    <img src="../Assets/settings-icon.png" alt="">
+                    <a href="">settings</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+    <div class="main-content">
+        <div class="header">
+            <div>
+                <h1>Map View</h1>
+            </div>
+            <div class="header-right">
+                <div class="search-bar">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <input type="text" placeholder="Search address or driver...">
+                    
+                </div>
+                <div class="filter">
+                    <div class="filter-item">
+                        <img src="../Assets/bytesize_filter.png" alt="filter icon">
+                        <label for="filter1">Filter</label>
+                        <img src="../Assets/dropdown-icon.png" alt="dropdown icon" class="dropdown-icon">
+                    </div>
+                </div>
+                
+                <div class="notification">
+                    <i class="fa-regular fa-bell"></i>
+                </div>
+            </div>
+
+        </div>
+        <div class="filter-modal">
+            <p>Status</p>
+            <ul class="modal-list">
+                <li>
+                    <img src="../Assets/rectangle-online.png" alt="">
+                    Active
+                </li>
+                <li>
+                    <img src="../Assets/rectangle-offline.png" alt="">
+                    Inactive
+                </li>
+                <li>
+                    <img src="../Assets/rectangle-offline.png" alt="">
+                    Delayed
+                </li>
+            </ul>
+            <button class="modal-btn">Done</button>
+        </div>
+        <div class="map-container">
+            <div id="map"></div>
+        </div>
+
+    </div>
+
+
+
+
+    <script src="script.js"></script>
+    <script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyByWJXgZmuWS-JCcPUpzgdFjWRTaVYb5aE&callback=initMap"
+        async defer></script>
+</body>
+
+</html>
+</body>
+
+</html>

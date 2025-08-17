@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Settings</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet" />
+</head>
+
+<body>
+
+    <div class="sidebar">
+        <div class="logo">
+            <img src="../../Assets/logo.png" alt="logo">
+        </div>
+        <div class="nav-links">
+            <ul>
+                <li>
+                    <img src="../../Assets/ic_outline-dashboard.png" alt="">
+                    <a href="">Dashboard</a>
+                </li>
+                <li>
+                    <img src="../../Assets/map-icon.png" alt="">
+                    <a href="">Map View</a>
+                </li>
+                <li>
+                    <img src="../../Assets/users-icon.png" alt="">
+                    <a href="">Drivers</a>
+                </li>
+                <li>
+                    <img src="../../Assets/delivery-icon.png" alt="">
+                    <a href="">Assign Trips</a>
+                </li>
+                <li class="li-active">
+                    <img src="../../Assets/settings-icon.png" alt="">
+                    <a href="">settings</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="header">
+            <div>
+                <h1>Settings</h1>
+            </div>
+            <div class="header-right">
+                <div class="search-bar">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <input type="text">
+                </div>
+
+                <div class="notification">
+                    <i class="fa-regular fa-bell"></i>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="main-content">
+            <div class="main-sidebar">
+                <div class="nav-links black">
+                    <ul>
+                        <li>
+                            <img src="../../Assets/user_icon.png" alt="">
+                            <a href="">Profile Setting</a>
+                        </li>
+                        <li>
+                            <img src="../../Assets/company-icon.png" alt="">
+                            <a href="">Company Info</a>
+                        </li>
+                        <li>
+                            <img src="../../Assets/notification-icon.png" alt="">
+                            <a href="">Notifications</a>
+                        </li>
+                        <li class="li-active">
+                            <img src="../../Assets/delivery-icon.png" alt="">
+                            <a href="" class="active">Delivery <br> Preferences</a>
+                        </li>
+                        <li>
+                            <img src="../../Assets/danger-triangle-icon.png" alt="">
+                            <a href="">Danger Zone</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="log-out">
+                    <a href="#">
+                        <img src="../../Assets/logout-icon.png" alt="">
+                        Log Out
+                    </a>
+                </div>
+            </div>
+
+            <div class="content">
+                <div class="wrapper">
+                    <div class="content-header">
+                        <h2>Delivery Settings</h2>
+                        <p>Configure your delivery preferences</p>
+                    </div>
+                    <form class="form">
+                        <div class="flex">
+                            <div>
+                                <p>Max Trips Per Driver</p>
+                                <input type="number">
+                            </div>
+                            <div>
+                                <p>Delivery Confirmation Method</p>
+                                <input type="number" placeholder="One-Time Pin(OTP)">
+                            </div>
+
+                        </div>
+                        <div class="row">
+                            <p>Maximum Break Per Shift</p>
+                            <input type="text" placeholder="10 Minutes">
+                        </div>
+                    </form>
+                </div>
+
+                <div class="btn">
+                    <button>Save Preferences</button>
+                </div>
+            </div>
+        </div>
+    </div>
