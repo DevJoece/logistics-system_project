@@ -56,7 +56,7 @@ body{
 .nav-links ul{
     display: flex;
     flex-direction: column;
-    gap: .8em;
+    gap: 1.5em;
 }
 .nav-links li{
     font-size: 1.125rem;
@@ -69,7 +69,7 @@ body{
     align-items: center;
     border-radius: 1rem;
     padding: 0 1.5em;
-    transition: background 0.3s ease-in-out;
+    /* transition: background 0.3s ease-in-out; */
     gap: .3em;
 }
 .nav-links li img,
